@@ -8,6 +8,15 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Sunday 29 November</title>
+      <description>Good morning, this is Indie Brief for Sunday 29 November.
+
+We start with a significant development in independent film financing and distribution. Deadline reports that David Fincher has revealed that The Further Mis-Adventures of Cliff Booth, the Tarantino-penned sequel to Once Upon a Time in Hollywood, could be his last movie. The film is currently playing in theaters ahead of its December 23rd </description>
+      <pubDate>Sun, 29 Nov 2026 13:24:43 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-11-29</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-29.mp3" length="596160" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Saturday 28 November</title>
       <description>Good morning, this is Indie Brief for Saturday 28 November.
 
@@ -133,15 +142,6 @@ Poland's documentary sector is celebrating a major milestone. Deadline reports t
       <pubDate>Mon, 16 Nov 2026 12:45:55 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-11-16</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-16.mp3" length="672912" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Sunday 15 November</title>
-      <description>Good morning, this is Indie Brief for Sunday 15 November.
-
-Modern Times Review covers Concrete Turned to Sand, a new documentary by Jessica Johnson and Ryan Ermacora exploring oyster farming on Canada's Cortes Island. The film offers a portrait of the fragile relationship between people, land and ocean, and will be of interest to documentary producers working in ecology and environmental storytell</description>
-      <pubDate>Sun, 15 Nov 2026 11:57:16 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-11-15</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-15.mp3" length="627552" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
