@@ -8,6 +8,15 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Monday 30 November</title>
+      <description>Good morning, this is Indie Brief for Monday 30 November.
+
+Starting with industry structure: Deadline reports that Banijay's Little Dot Studios is on a mission to unearth the next History Hit through mergers and acquisitions and creator partnerships. The YouTube-first digital content pioneer is being positioned as a key business driver for the combined Banijay and All3Media group under new chairma</description>
+      <pubDate>Mon, 30 Nov 2026 15:28:05 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-11-30</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-30.mp3" length="645552" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Sunday 29 November</title>
       <description>Good morning, this is Indie Brief for Sunday 29 November.
 
@@ -133,15 +142,6 @@ Deadline reports that a French vertical video drama app called Shortstory has op
       <pubDate>Tue, 17 Nov 2026 13:27:13 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-11-17</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-17.mp3" length="687888" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Monday 16 November</title>
-      <description>Good morning, this is Indie Brief for Monday 16 November.
-
-Poland's documentary sector is celebrating a major milestone. Deadline reports that Millennium Docs Against Gravity has officially become the world's second biggest documentary film festival by audience numbers. The festival, which took place in May this year, recorded one hundred and eighty thousand admissions, putting it just behind IDFA</description>
-      <pubDate>Mon, 16 Nov 2026 12:45:55 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-11-16</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-16.mp3" length="672912" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
