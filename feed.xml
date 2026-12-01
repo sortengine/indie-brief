@@ -8,6 +8,17 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Tuesday 1 December</title>
+      <description>Good morning, this is Indie Brief for Tuesday 1 December.
+
+Realscreen reports that the U.S. purchased a record amount of British-owned television content last year, with purchases of UK television increasing 15 percent to 917 million pounds. That's good news for UK independent producers looking to secure international sales.
+
+Also from Realscreen, BBC Studios and Banijay Asia have extended their p</description>
+      <pubDate>Tue, 01 Dec 2026 22:38:52 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-01</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-01.mp3" length="592416" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Monday 30 November</title>
       <description>Good morning, this is Indie Brief for Monday 30 November.
 
@@ -133,15 +144,6 @@ Qatar's Film Committee is moving from vision to execution. The body overseeing t
       <pubDate>Wed, 18 Nov 2026 13:03:27 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-11-18</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-18.mp3" length="525888" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Tuesday 17 November</title>
-      <description>Good morning, this is Indie Brief for Tuesday 17 November.
-
-Deadline reports that a French vertical video drama app called Shortstory has opened a one point one million dollar funding round to accelerate across the French-speaking world. The platform has already produced fifty four original series and accumulated more than ninety million views, showing strong potential in the growing microdrama sp</description>
-      <pubDate>Tue, 17 Nov 2026 13:27:13 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-11-17</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-17.mp3" length="687888" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
