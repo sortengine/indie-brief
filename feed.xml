@@ -8,6 +8,17 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Thursday 3 December</title>
+      <description>Good morning, this is Indie Brief for Thursday 3 December.
+
+Realscreen reports that Nutopia's digital-first studio Youtopia has unveiled a new series called Extraordinary Ordinary, starring Jeff Goldblum and Stephen Fry. The series was revealed by Nutopia founder and CEO Jane Root at Content London.
+
+The Guardian has set a free online release date of December 7th for the documentary NAZA, directed</description>
+      <pubDate>Thu, 03 Dec 2026 03:49:32 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-03</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-03.mp3" length="637776" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Tuesday 1 December</title>
       <description>Good morning, this is Indie Brief for Tuesday 1 December.
 
@@ -135,15 +146,6 @@ Realscreen reports that the International Documentary Festival Amsterdam's Forum
       <pubDate>Thu, 19 Nov 2026 13:08:07 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-11-19</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-19.mp3" length="632304" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Wednesday 18 November</title>
-      <description>Good morning, this is Indie Brief for Wednesday 18 November.
-
-Qatar's Film Committee is moving from vision to execution. The body overseeing the country's film and TV business is gearing up for the second edition of its Industry Days, running from November 19 to 20 alongside the Doha Film Festival. The inaugural edition last year unveiled long-gestated plans, and this year promises to build on tha</description>
-      <pubDate>Wed, 18 Nov 2026 13:03:27 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-11-18</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-18.mp3" length="525888" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
