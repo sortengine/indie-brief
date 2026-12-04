@@ -8,6 +8,15 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Friday 4 December</title>
+      <description>Good morning, this is Indie Brief for Friday 4 December.
+
+A US federal film and TV tax credit is gaining momentum. Deadline reports that with two weeks left in the Republican-controlled Congress's lame duck session, the long-shot goal of establishing a federal film and television tax credit has suddenly become more focused and realistic. House Ways and Means Committee chair Rep. Jason Smith has sc</description>
+      <pubDate>Fri, 04 Dec 2026 05:13:47 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-04</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-04.mp3" length="654768" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Thursday 3 December</title>
       <description>Good morning, this is Indie Brief for Thursday 3 December.
 
@@ -137,15 +146,6 @@ Starting with a significant development for European filmmakers. Screen Daily re
       <pubDate>Fri, 20 Nov 2026 12:53:46 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-11-20</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-20.mp3" length="658944" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Thursday 19 November</title>
-      <description>Good morning, this is Indie Brief for Thursday 19 November.
-
-Realscreen reports that the International Documentary Festival Amsterdam's Forum Awards were revealed this week, with Pallavi Paul's How Love Moves receiving the Al Jazeera Documentary Co-Production Award. Meanwhile, Asmahan Bkerat's Jordan-Palestine co-production Concrete Land is leading the nominations for this year's IDA Documentary A</description>
-      <pubDate>Thu, 19 Nov 2026 13:08:07 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-11-19</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-19.mp3" length="632304" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
