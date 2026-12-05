@@ -8,6 +8,17 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Saturday 5 December</title>
+      <description>Good morning, this is Indie Brief for Saturday 5 December.
+
+Starting with awards news. Deadline reports that Concrete Land has taken the top prize at the IDA Documentary Awards. The film, directed by Asmahan Bkerat and set in Jordan, won Best Documentary Feature, triumphing over competition including You Can See Everything, A Fox Under a Pink Moon, and Rehearsals for a Revolution.
+
+In commissionin</description>
+      <pubDate>Sat, 05 Dec 2026 13:20:52 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-05</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-05.mp3" length="654768" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Friday 4 December</title>
       <description>Good morning, this is Indie Brief for Friday 4 December.
 
@@ -137,15 +148,6 @@ Re</description>
       <pubDate>Sat, 21 Nov 2026 12:39:43 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-11-21</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-21.mp3" length="734976" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Friday 20 November</title>
-      <description>Good morning, this is Indie Brief for Friday 20 November.
-
-Starting with a significant development for European filmmakers. Screen Daily reports that Members of the European Parliament have proposed a funding increase for the EU's ringfenced Media programme, with moves expected to lead to dedicated financing of at least two billion euros for film and TV-focused initiatives. That's substantial back</description>
-      <pubDate>Fri, 20 Nov 2026 12:53:46 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-11-20</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-20.mp3" length="658944" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
