@@ -8,6 +8,17 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Monday 7 December</title>
+      <description>Good morning, this is Indie Brief for Monday 7 December.
+
+The eighty-fourth Golden Globe nominations were unveiled this morning, with documentary getting rare recognition. POV Magazine reports that You Can See Everything has been nominated in the Cinematic and Box Office Achievement category, marking a significant moment for non-fiction at the awards.
+
+Meanwhile, the Realscreen Awards have announc</description>
+      <pubDate>Mon, 07 Dec 2026 15:22:17 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-07</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-07.mp3" length="634896" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Sunday 6 December</title>
       <description>Good morning, this is Indie Brief for Sunday 6 December.
 
@@ -139,15 +150,6 @@ Deadline reports that The Dark Side Of Surfing, a new documentary investigation 
       <pubDate>Mon, 23 Nov 2026 14:39:46 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-11-23</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-23.mp3" length="715392" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Sunday 22 November</title>
-      <description>Good morning, this is Indie Brief for Sunday 22 November.
-
-Screen Daily reports that the US is preparing to welcome international co-productions once a new tax credit is in place. A Trump advisor has indicated that Qatar should be first on the list of countries to partner with the US, signalling potential opportunities for European producers to explore co-production deals with American counterpart</description>
-      <pubDate>Sun, 22 Nov 2026 12:36:17 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-11-22</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-22.mp3" length="612720" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
