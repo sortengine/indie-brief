@@ -8,6 +8,17 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Tuesday 8 December</title>
+      <description>Good morning, this is Indie Brief for Tuesday eight December.
+
+Realscreen reports that Abramorama has acquired North American theatrical rights to the documentary Pretty Dirty: The Life and Times of Marilyn Minter, directed and produced by Jennifer Ash Rudick and Amanda Benchley. The film explores the life and work of the renowned U.S. artist.
+
+In co-production news, Mariana Rondón and Marité Ugás</description>
+      <pubDate>Tue, 08 Dec 2026 15:30:10 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-08</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-08.mp3" length="666576" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Monday 7 December</title>
       <description>Good morning, this is Indie Brief for Monday 7 December.
 
@@ -141,15 +152,6 @@ Also in leadership moves, Realscreen reports that Passio</description>
       <pubDate>Tue, 24 Nov 2026 14:52:46 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-11-24</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-24.mp3" length="643968" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Monday 23 November</title>
-      <description>Good morning, this is Indie Brief for Monday 23 November.
-
-Deadline reports that The Dark Side Of Surfing, a new documentary investigation into allegations of sexual abuse and harassment in the international and US surfing industries, is in development. The project is led by BAFTA-winning documentarian Sarah Macdonald, CEO of Make Waves Films, and includes leading women's rights lawyer Ann Olivari</description>
-      <pubDate>Mon, 23 Nov 2026 14:39:46 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-11-23</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-23.mp3" length="715392" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
