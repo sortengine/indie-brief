@@ -8,6 +8,17 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Wednesday 9 December</title>
+      <description>Good morning, this is Indie Brief for Wednesday 9 December.
+
+Realscreen reports that the UK broadcaster 5 has commissioned Breaking Point: Suicide with Dan Walker from London-based ITN Productions. The documentary explores the male suicide epidemic and is inspired by suicide prevention work.
+
+Also from Realscreen, Apple TV has set a January 29 premiere for Fleetwood Mac: The Chain, a documentary f</description>
+      <pubDate>Wed, 09 Dec 2026 17:55:38 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-09</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-09.mp3" length="628992" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Tuesday 8 December</title>
       <description>Good morning, this is Indie Brief for Tuesday eight December.
 
@@ -141,17 +152,6 @@ The British film and television industry is brac</description>
       <pubDate>Wed, 25 Nov 2026 14:22:44 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-11-25</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-25.mp3" length="683136" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Tuesday 24 November</title>
-      <description>Good morning, this is Indie Brief for Tuesday 24 November.
-
-Realscreen reports that Silverback Films, the Bristol-based Banijay UK-owned production company behind Ocean with David Attenborough, has promoted three senior figures, including elevating Jane Hamlin to CEO. Hamlin was previously chief operating officer and director of production.
-
-Also in leadership moves, Realscreen reports that Passio</description>
-      <pubDate>Tue, 24 Nov 2026 14:52:46 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-11-24</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-24.mp3" length="643968" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
