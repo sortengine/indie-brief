@@ -8,6 +8,15 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Thursday 10 December</title>
+      <description>Good morning, this is Indie Brief for Thursday 10 December.
+
+Starting with festivals. POV Magazine reports that Sundance has announced its documentary line-up for 2027, including new films from James Marsh and Werner Herzog, as well as the Canadian documentary Caustics by Tyson Houseman. Meanwhile, Deadline reports that the 56th Rotterdam International Film Festival has unveiled its opening film: </description>
+      <pubDate>Thu, 10 Dec 2026 19:42:26 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-10</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-10.mp3" length="722736" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Wednesday 9 December</title>
       <description>Good morning, this is Indie Brief for Wednesday 9 December.
 
@@ -141,17 +150,6 @@ Deadline reports that Wild Horse Nine and Blueprint Pictures, the producers behi
       <pubDate>Thu, 26 Nov 2026 13:54:24 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-11-26</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-26.mp3" length="617184" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Wednesday 25 November</title>
-      <description>Good morning, this is Indie Brief for Wednesday 25 November.
-
-Deadline reports that the UK actors union Equity is preparing to enter negotiations with Netflix, Disney and Apple early next year. This comes as Equity nears completion of its long-awaited deal with producer trade body Pact. The streamer talks are expected to begin at the start of 2025.
-
-The British film and television industry is brac</description>
-      <pubDate>Wed, 25 Nov 2026 14:22:44 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-11-25</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-25.mp3" length="683136" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
