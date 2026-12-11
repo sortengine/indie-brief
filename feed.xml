@@ -8,6 +8,17 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Friday 11 December</title>
+      <description>Good morning, this is Indie Brief for Friday 11 December.
+
+Realscreen reports that Sundance has unveiled its feature documentary lineup for the festival's first Boulder edition, with new docs from Julia Bacha, James Marsh, Werner Herzog, World of Wonder's Fenton Bailey and Randy Barbato, and Jessica Kingdon among the world premieres announced.
+
+Screen Daily is highlighting UK and Irish projects he</description>
+      <pubDate>Fri, 11 Dec 2026 20:53:36 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-11</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-11.mp3" length="570816" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Thursday 10 December</title>
       <description>Good morning, this is Indie Brief for Thursday 10 December.
 
@@ -141,15 +152,6 @@ Also from Realscree</description>
       <pubDate>Fri, 27 Nov 2026 13:52:40 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-11-27</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-27.mp3" length="657216" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Thursday 26 November</title>
-      <description>Good morning, this is Indie Brief for Thursday 26 November.
-
-Deadline reports that Wild Horse Nine and Blueprint Pictures, the producers behind Three Billboards Outside Ebbing Missouri, have secured English-language remake rights to the German comedy No Hit Wonder. The story follows a fallen rock star who ends up in a psychiatric ward and helps the resident choir achieve national success. It's a t</description>
-      <pubDate>Thu, 26 Nov 2026 13:54:24 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-11-26</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-26.mp3" length="617184" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
