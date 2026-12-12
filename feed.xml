@@ -8,6 +8,15 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Saturday 12 December</title>
+      <description>Good morning, this is Indie Brief for Saturday 12 December.
+
+Deadline reports that film incentive legislation will likely have to wait until the next Congress. The Senate passed a bill extending government funding through March 19th, averting a shutdown with an 82 to 14 vote. While that resolves immediate funding questions, passage of a farm bill, defense authorization and additional Pentagon fund</description>
+      <pubDate>Sat, 12 Dec 2026 19:40:00 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-12</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-12.mp3" length="667296" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Friday 11 December</title>
       <description>Good morning, this is Indie Brief for Friday 11 December.
 
@@ -141,17 +150,6 @@ Also from Realscreen, there's movement in key commissio</description>
       <pubDate>Sat, 28 Nov 2026 12:59:41 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-11-28</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-28.mp3" length="633168" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Friday 27 November</title>
-      <description>Good morning, this is Indie Brief for Friday 27 November.
-
-Realscreen reports that the microdrama business is projected to reach global revenues of twenty billion dollars by twenty twenty-six. While the sector continues to grow in both the US and international markets, producers should be aware that marketing costs and monetization challenges are impacting this nascent medium.
-
-Also from Realscree</description>
-      <pubDate>Fri, 27 Nov 2026 13:52:40 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-11-27</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-27.mp3" length="657216" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
