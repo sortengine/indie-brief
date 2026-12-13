@@ -8,6 +8,15 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Sunday 13 December</title>
+      <description>Good morning, this is Indie Brief for Sunday 13 December.
+
+Deadline reports that Jesse Eisenberg's film The Debut from A24 has opened to 539 thousand dollars on just five screens in New York and LA, delivering a per-screen average of 108 thousand dollars. That's the strongest limited opening of 2026 by a significant margin, and among the best of the decade so far. It marks A24's second-best limite</description>
+      <pubDate>Sun, 13 Dec 2026 19:05:54 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-13</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-13.mp3" length="536256" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Saturday 12 December</title>
       <description>Good morning, this is Indie Brief for Saturday 12 December.
 
@@ -139,17 +148,6 @@ We start with a significant development in independent film financing and distri
       <pubDate>Sun, 29 Nov 2026 13:24:43 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-11-29</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-29.mp3" length="596160" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Saturday 28 November</title>
-      <description>Good morning, this is Indie Brief for Saturday 28 November.
-
-Realscreen reports that Blue Ant Media is accelerating its growth strategy following major acquisitions this year, positioning itself as a significant new player in the global content ecosystem. The company is now looking to capitalize on those assets across its expanded portfolio.
-
-Also from Realscreen, there's movement in key commissio</description>
-      <pubDate>Sat, 28 Nov 2026 12:59:41 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-11-28</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-11-28.mp3" length="633168" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
