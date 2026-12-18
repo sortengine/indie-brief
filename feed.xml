@@ -8,6 +8,17 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Friday 18 December</title>
+      <description>Good morning, this is Indie Brief for Friday 18 December.
+
+Realscreen reports that Fox Creator Studios is teaming with four major brands on creator-led digital-first series spanning culinary, automotive and comedic unscripted content. The projects aim to give advertisers new opportunities in the growing creator economy space.
+
+Modern Times Review announces that Fipadoc, the Biarritz documentary fe</description>
+      <pubDate>Fri, 18 Dec 2026 10:33:27 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-18</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-18.mp3" length="692784" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Thursday 17 December</title>
       <description>Good morning, this is Indie Brief for Thursday 17 December.
 
@@ -141,17 +152,6 @@ A US federal film and TV tax credit is gaining momentum. Deadline reports that w
       <pubDate>Fri, 04 Dec 2026 05:13:47 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-12-04</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-04.mp3" length="654768" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Thursday 3 December</title>
-      <description>Good morning, this is Indie Brief for Thursday 3 December.
-
-Realscreen reports that Nutopia's digital-first studio Youtopia has unveiled a new series called Extraordinary Ordinary, starring Jeff Goldblum and Stephen Fry. The series was revealed by Nutopia founder and CEO Jane Root at Content London.
-
-The Guardian has set a free online release date of December 7th for the documentary NAZA, directed</description>
-      <pubDate>Thu, 03 Dec 2026 03:49:32 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-12-03</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-03.mp3" length="637776" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
