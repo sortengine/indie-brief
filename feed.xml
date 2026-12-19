@@ -8,6 +8,17 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Saturday 19 December</title>
+      <description>Good morning, this is Indie Brief for Saturday 19 December.
+
+Realscreen reports that the Nonfiction Hotlist has unveiled twenty three projects for its second edition, including features, shorts, podcasts and a docuseries. The selection was made by the team behind the initiative, established by former RadicalMedia and ESPN Films development leaders.
+
+Also in the documentary space, Realscreen report</description>
+      <pubDate>Sat, 19 Dec 2026 10:02:39 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-19</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-19.mp3" length="655488" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Friday 18 December</title>
       <description>Good morning, this is Indie Brief for Friday 18 December.
 
@@ -143,15 +154,6 @@ In commissionin</description>
       <pubDate>Sat, 05 Dec 2026 13:20:52 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-12-05</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-05.mp3" length="654768" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Friday 4 December</title>
-      <description>Good morning, this is Indie Brief for Friday 4 December.
-
-A US federal film and TV tax credit is gaining momentum. Deadline reports that with two weeks left in the Republican-controlled Congress's lame duck session, the long-shot goal of establishing a federal film and television tax credit has suddenly become more focused and realistic. House Ways and Means Committee chair Rep. Jason Smith has sc</description>
-      <pubDate>Fri, 04 Dec 2026 05:13:47 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-12-04</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-04.mp3" length="654768" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
