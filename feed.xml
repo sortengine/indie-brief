@@ -8,6 +8,15 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Monday 21 December</title>
+      <description>Good morning, this is Indie Brief for Monday 21 December.
+
+Modern Times Review has published a feature on Kinedok, the documentary film festival and distribution platform, exploring their mission to decentralise documentary cinema and create conditions where audiences feel that documentary truly belongs to them. The piece highlights how Kinedok is working to broaden access to documentary filmmakin</description>
+      <pubDate>Mon, 21 Dec 2026 11:49:34 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-21</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-21.mp3" length="486720" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Sunday 20 December</title>
       <description>Good morning, this is Indie Brief for Sunday 20 December.
 
@@ -141,17 +150,6 @@ Meanwhile, the Realscreen Awards have announc</description>
       <pubDate>Mon, 07 Dec 2026 15:22:17 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-12-07</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-07.mp3" length="634896" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Sunday 6 December</title>
-      <description>Good morning, this is Indie Brief for Sunday 6 December.
-
-The International Documentary Association has announced the winners of the 42nd Annual IDA Documentary Awards. The IDA Awards remain one of the most prestigious honours recognising excellence in documentary filmmaking globally, so check the IDA website for the full list of winners across all categories.
-
-Turning to European cinema, Deadline</description>
-      <pubDate>Sun, 06 Dec 2026 13:30:16 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-12-06</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-06.mp3" length="565488" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
