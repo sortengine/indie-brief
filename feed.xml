@@ -8,6 +8,17 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Tuesday 22 December</title>
+      <description>Good morning, this is Indie Brief for Tuesday 22 December.
+
+Screen Daily reports that Canal Plus has warned a proposed tax hike could jeopardise French film industry investment. The government says the move simplifies taxation by bringing pay TV services in line with streaming platforms, but the broadcaster has raised concerns about its impact on production funding.
+
+In Canada, the Writers Guild o</description>
+      <pubDate>Tue, 22 Dec 2026 11:37:41 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-22</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-22.mp3" length="593136" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Monday 21 December</title>
       <description>Good morning, this is Indie Brief for Monday 21 December.
 
@@ -139,17 +150,6 @@ In co-production news, Mariana Rondón and Marité Ugás</description>
       <pubDate>Tue, 08 Dec 2026 15:30:10 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-12-08</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-08.mp3" length="666576" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Monday 7 December</title>
-      <description>Good morning, this is Indie Brief for Monday 7 December.
-
-The eighty-fourth Golden Globe nominations were unveiled this morning, with documentary getting rare recognition. POV Magazine reports that You Can See Everything has been nominated in the Cinematic and Box Office Achievement category, marking a significant moment for non-fiction at the awards.
-
-Meanwhile, the Realscreen Awards have announc</description>
-      <pubDate>Mon, 07 Dec 2026 15:22:17 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-12-07</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-07.mp3" length="634896" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
