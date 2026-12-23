@@ -8,6 +8,15 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Wednesday 23 December</title>
+      <description>Good morning, this is Indie Brief for Wednesday 23 December.
+
+Deadline reports that the Athens Film Office and The Black List have announced the participants for the 2027 edition of The Owl Screenwriting Workshop. Ten writers and their projects have been selected for the fifth year of the initiative, which runs from January twelve to fifteen in Athens, Greece. It's a valuable opportunity for scree</description>
+      <pubDate>Wed, 23 Dec 2026 11:29:10 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-23</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-23.mp3" length="646128" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Tuesday 22 December</title>
       <description>Good morning, this is Indie Brief for Tuesday 22 December.
 
@@ -139,17 +148,6 @@ Also from Realscreen, Apple TV has set a January 29 premiere for Fleetwood Mac: 
       <pubDate>Wed, 09 Dec 2026 17:55:38 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-12-09</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-09.mp3" length="628992" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Tuesday 8 December</title>
-      <description>Good morning, this is Indie Brief for Tuesday eight December.
-
-Realscreen reports that Abramorama has acquired North American theatrical rights to the documentary Pretty Dirty: The Life and Times of Marilyn Minter, directed and produced by Jennifer Ash Rudick and Amanda Benchley. The film explores the life and work of the renowned U.S. artist.
-
-In co-production news, Mariana Rondón and Marité Ugás</description>
-      <pubDate>Tue, 08 Dec 2026 15:30:10 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-12-08</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-08.mp3" length="666576" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
