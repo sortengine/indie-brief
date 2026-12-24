@@ -8,6 +8,15 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Thursday 24 December</title>
+      <description>Good morning, this is Indie Brief for Thursday 24 December.
+
+Modern Times Review reports that several major opportunities have opened for documentary makers across Europe. The IDF and Millennium Docs Against Gravity are launching a Short Pitch Program for 2027, with five teams working on shorts connected to Central and Eastern Europe pitching to industry guests in Warsaw in May. Applications close</description>
+      <pubDate>Thu, 24 Dec 2026 11:28:53 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-24</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-24.mp3" length="569520" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Wednesday 23 December</title>
       <description>Good morning, this is Indie Brief for Wednesday 23 December.
 
@@ -137,17 +146,6 @@ Starting with festivals. POV Magazine reports that Sundance has announced its do
       <pubDate>Thu, 10 Dec 2026 19:42:26 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-12-10</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-10.mp3" length="722736" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Wednesday 9 December</title>
-      <description>Good morning, this is Indie Brief for Wednesday 9 December.
-
-Realscreen reports that the UK broadcaster 5 has commissioned Breaking Point: Suicide with Dan Walker from London-based ITN Productions. The documentary explores the male suicide epidemic and is inspired by suicide prevention work.
-
-Also from Realscreen, Apple TV has set a January 29 premiere for Fleetwood Mac: The Chain, a documentary f</description>
-      <pubDate>Wed, 09 Dec 2026 17:55:38 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-12-09</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-09.mp3" length="628992" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
