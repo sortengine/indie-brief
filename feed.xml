@@ -8,6 +8,15 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Friday 25 December</title>
+      <description>Good morning, this is Indie Brief for Friday 25 December.
+
+Deadline reports that Neon is releasing Luca Guadagnino's Artificial in limited cinemas this weekend. The film was produced by Amazon but dropped by the platform, reportedly due to its unflattering portrayal of a key figure. It's opening alongside Mubi's Coward and Focus Features' Werewulf, while A24's The Debut by Jesse Eisenberg expands </description>
+      <pubDate>Fri, 25 Dec 2026 11:31:48 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-25</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-25.mp3" length="481824" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Thursday 24 December</title>
       <description>Good morning, this is Indie Brief for Thursday 24 December.
 
@@ -137,15 +146,6 @@ Screen Daily is highlighting UK and Irish projects he</description>
       <pubDate>Fri, 11 Dec 2026 20:53:36 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-12-11</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-11.mp3" length="570816" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Thursday 10 December</title>
-      <description>Good morning, this is Indie Brief for Thursday 10 December.
-
-Starting with festivals. POV Magazine reports that Sundance has announced its documentary line-up for 2027, including new films from James Marsh and Werner Herzog, as well as the Canadian documentary Caustics by Tyson Houseman. Meanwhile, Deadline reports that the 56th Rotterdam International Film Festival has unveiled its opening film: </description>
-      <pubDate>Thu, 10 Dec 2026 19:42:26 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-12-10</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-10.mp3" length="722736" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
