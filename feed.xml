@@ -8,6 +8,15 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Saturday 26 December</title>
+      <description>Good morning, this is Indie Brief for Saturday 26 December.
+
+Deadline reports that HBO's new Harry Potter series has launched with mixed critical reception. The first two episodes of Harry Potter and the Philosopher's Stone dropped on HBO Max, with reviewers noting that the big-budget TV adaptation distinguishes itself from both the books and the original films with key creative changes. The Guard</description>
+      <pubDate>Sat, 26 Dec 2026 10:58:46 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-26</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-26.mp3" length="511920" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Friday 25 December</title>
       <description>Good morning, this is Indie Brief for Friday 25 December.
 
@@ -135,17 +144,6 @@ Deadline reports that film incentive legislation will likely have to wait until 
       <pubDate>Sat, 12 Dec 2026 19:40:00 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-12-12</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-12.mp3" length="667296" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Friday 11 December</title>
-      <description>Good morning, this is Indie Brief for Friday 11 December.
-
-Realscreen reports that Sundance has unveiled its feature documentary lineup for the festival's first Boulder edition, with new docs from Julia Bacha, James Marsh, Werner Herzog, World of Wonder's Fenton Bailey and Randy Barbato, and Jessica Kingdon among the world premieres announced.
-
-Screen Daily is highlighting UK and Irish projects he</description>
-      <pubDate>Fri, 11 Dec 2026 20:53:36 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-12-11</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-11.mp3" length="570816" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
