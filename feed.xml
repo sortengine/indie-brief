@@ -8,6 +8,15 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Sunday 27 December</title>
+      <description>Good morning, this is Indie Brief for Sunday 27 December.
+
+Screen Daily has published an in-depth conversation between UK directors Clio Barnard and Andrew Haigh, exploring their career trajectories and reflecting on the state of the British film industry. Both directors discuss their hybrid documentary origins, offering insights valuable for independent producers navigating the evolving landscape</description>
+      <pubDate>Sun, 27 Dec 2026 11:09:59 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-27</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-27.mp3" length="636624" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Saturday 26 December</title>
       <description>Good morning, this is Indie Brief for Saturday 26 December.
 
@@ -135,15 +144,6 @@ Deadline reports that Jesse Eisenberg's film The Debut from A24 has opened to 53
       <pubDate>Sun, 13 Dec 2026 19:05:54 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-12-13</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-13.mp3" length="536256" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Saturday 12 December</title>
-      <description>Good morning, this is Indie Brief for Saturday 12 December.
-
-Deadline reports that film incentive legislation will likely have to wait until the next Congress. The Senate passed a bill extending government funding through March 19th, averting a shutdown with an 82 to 14 vote. While that resolves immediate funding questions, passage of a farm bill, defense authorization and additional Pentagon fund</description>
-      <pubDate>Sat, 12 Dec 2026 19:40:00 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-12-12</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-12.mp3" length="667296" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
