@@ -8,6 +8,17 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Monday 28 December</title>
+      <description>Good morning, this is Indie Brief for Monday 28 December.
+
+We start with some positive news for independent filmmakers. Screen Daily reports on the year's top documentaries, with critics selecting their favourite films from 2026. It's a timely reminder as we head into festival season that strong documentary work continues to gain recognition and industry attention.
+
+On the box office front, Deadli</description>
+      <pubDate>Mon, 28 Dec 2026 13:07:39 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-28</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-28.mp3" length="576144" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Sunday 27 December</title>
       <description>Good morning, this is Indie Brief for Sunday 27 December.
 
@@ -135,15 +146,6 @@ Realscreen reports that Sundance has selected 65 shor</description>
       <pubDate>Mon, 14 Dec 2026 20:53:47 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-12-14</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-14.mp3" length="691488" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Sunday 13 December</title>
-      <description>Good morning, this is Indie Brief for Sunday 13 December.
-
-Deadline reports that Jesse Eisenberg's film The Debut from A24 has opened to 539 thousand dollars on just five screens in New York and LA, delivering a per-screen average of 108 thousand dollars. That's the strongest limited opening of 2026 by a significant margin, and among the best of the decade so far. It marks A24's second-best limite</description>
-      <pubDate>Sun, 13 Dec 2026 19:05:54 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-12-13</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-13.mp3" length="536256" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
