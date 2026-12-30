@@ -8,6 +8,17 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Wednesday 30 December</title>
+      <description>Good morning, this is Indie Brief for Wednesday 30 December.
+
+Screen Daily reports that the BFI's ten biggest distribution awards of 2026 went to films including The Cycle of Love, Stitch Head, and La Bola Negra, recognizing standout UK and European independent releases across the year.
+
+In US incentive news, a California senator says that proposed production incentive legislation has an even grea</description>
+      <pubDate>Wed, 30 Dec 2026 11:53:26 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-30</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-30.mp3" length="660240" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Tuesday 29 December</title>
       <description>Good morning, this is Indie Brief for Tuesday 29 December.
 
@@ -133,17 +144,6 @@ Also ahead o</description>
       <pubDate>Thu, 17 Dec 2026 10:58:06 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-12-17</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-17.mp3" length="596592" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Wednesday 16 December</title>
-      <description>Good morning, this is Indie Brief for Wednesday 16 December.
-
-Realscreen reports that the Academy has unveiled its shortlists for Documentary Feature and Documentary Short for the ninety ninth Academy Awards in March. The shortlists include titles such as You Can See Everything, NAZA, American Doctor, Musk and To Hold a Mountain.
-
-The Rotterdam Film Festival has revealed its 2027 competition lineu</description>
-      <pubDate>Wed, 16 Dec 2026 15:24:23 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-12-16</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-16.mp3" length="683424" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
