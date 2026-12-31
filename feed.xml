@@ -8,6 +8,15 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Thursday 31 December</title>
+      <description>Good morning, this is Indie Brief for Thursday 31 December.
+
+Shakespeare's Globe has appointed its first screenwriter in residence. BAFTA-nominated filmmaker Tina Gharavi, who directed I Am Nasrine, will develop a feature film exploring Shakespeare's so-called seven lost years. The project brings together archaeology, historical research and cinematic storytelling, positioning the reconstructed El</description>
+      <pubDate>Thu, 31 Dec 2026 12:20:21 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2026-12-31</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-31.mp3" length="692064" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Wednesday 30 December</title>
       <description>Good morning, this is Indie Brief for Wednesday 30 December.
 
@@ -133,17 +142,6 @@ Modern Times Review announces that Fipadoc, the Biarritz documentary fe</descrip
       <pubDate>Fri, 18 Dec 2026 10:33:27 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-12-18</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-18.mp3" length="692784" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Thursday 17 December</title>
-      <description>Good morning, this is Indie Brief for Thursday 17 December.
-
-Deadline reports that The Lightkeeper, an Irish-Canadian drama starring Dominic Cooper and Sarah Gadon, has secured international sales through Caroline Stern's Canoe Film. The drama will premiere to international buyers at the European Film Market in Berlin in February, so if you're heading to EFM, this one's worth noting.
-
-Also ahead o</description>
-      <pubDate>Thu, 17 Dec 2026 10:58:06 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-12-17</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-17.mp3" length="596592" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
