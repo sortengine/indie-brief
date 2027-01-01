@@ -8,6 +8,15 @@
     <itunes:author>Sort Engine</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Indie Brief, Friday 1 January</title>
+      <description>Good morning, this is Indie Brief for Friday first of January.
+
+We start with a significant move in independent exhibition. Deadline reports that A24 has acquired Los Feliz 3 Theatre in Los Angeles, continuing its expansion into cinema ownership following its purchase of New York's Cherry Lane Theater in 2023. The Los Feliz, a neighbourhood fixture since the nineteen thirties, will close for renov</description>
+      <pubDate>Fri, 01 Jan 2027 12:50:11 +0000</pubDate>
+      <guid isPermaLink="false">indie-brief-2027-01-01</guid>
+      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2027-01-01.mp3" length="578304" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Indie Brief, Thursday 31 December</title>
       <description>Good morning, this is Indie Brief for Thursday 31 December.
 
@@ -131,17 +140,6 @@ Also in the documentary space, Realscreen report</description>
       <pubDate>Sat, 19 Dec 2026 10:02:39 +0000</pubDate>
       <guid isPermaLink="false">indie-brief-2026-12-19</guid>
       <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-19.mp3" length="655488" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Indie Brief, Friday 18 December</title>
-      <description>Good morning, this is Indie Brief for Friday 18 December.
-
-Realscreen reports that Fox Creator Studios is teaming with four major brands on creator-led digital-first series spanning culinary, automotive and comedic unscripted content. The projects aim to give advertisers new opportunities in the growing creator economy space.
-
-Modern Times Review announces that Fipadoc, the Biarritz documentary fe</description>
-      <pubDate>Fri, 18 Dec 2026 10:33:27 +0000</pubDate>
-      <guid isPermaLink="false">indie-brief-2026-12-18</guid>
-      <enclosure url="https://sortengine.github.io/indie-brief/episodes/2026-12-18.mp3" length="692784" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
